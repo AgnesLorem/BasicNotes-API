@@ -1,0 +1,12 @@
+{
+    "servers": {
+        "encore-mcp": {
+            "args": [
+                "mcp",
+                "run",
+                "--app=basic-note-api-vkni"
+            ],
+            "command": "encore"
+        }
+    }
+}
